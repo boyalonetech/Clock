@@ -1,0 +1,65 @@
+body {
+background-image: url(MTP-VD300G-1E-000.jpg);
+background-repeat: no-repeat;
+background-position: center;
+background-size: cover;
+background-attachment: fixed;
+margin: 0;
+
+}
+
+#clock-container {
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    height: 100vh;
+    font-weight: bold;
+    font-family: monospace;
+    font-size: 5rem;
+}
+
+
+#clock {
+    text-align: center;
+    font-weight: bold;
+    font-family: monospace;
+    color: white;
+    backdrop-filter: blur(7px);
+    padding: 10px;
+    border: 5px solid white;
+    width: 35%;
+    animation: color 3s ease-in-out 30ms infinite;
+    border-radius: 40px;
+}
+
+@keyframes color {
+    0% {
+        color: white;
+        text-shadow: 0 0 10px white;
+        border: 8px solid blue;
+
+    }
+    50% {
+        color: white;
+        text-shadow: 0 0 10px white;
+        border: 8px solid red;
+    }
+    100% {
+        color: white;
+        text-shadow: 0 0 10px white;
+        border: 8px solid limegreen;
+
+    }
+}
+
+.clock {
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    color: gold;
+    font-size: 1.2em;
+    backdrop-filter: blur(4px);
+    -webkit-text-stroke: 2px red;
+    position: fixed;
+    margin-left: 35%;
+}
